@@ -1,0 +1,4 @@
+main: com.hotmail.stoffer009.HLHarvest
+name: HLHarvest
+version: "1.0"
+depend: [ HeadDatabase, Vault ]
